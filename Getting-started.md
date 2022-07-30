@@ -1,5 +1,5 @@
-**1 - How to start the program**
+**1 - How to start Text Journey**
 
 
 
-1: To start the program, run "Window_manager"
+1: To start Text Journey, run "Window_manager"
